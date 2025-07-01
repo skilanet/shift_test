@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">shift_test</string>
+
+    <!-- All users screen -->
+    <string name="all_users_network_error">Error with network connection\nplease try again later</string>
+    <string name="all_users_server_error">Error with server\nplease try again later</string>
+    <string name="all_users_db_empty">Database is empty\nto get users click the button below</string>
+    <string name="all_users_users_not_found">Users not found</string>
+    <string name="all_users_button">Get users</string>
+    <string name="all_users_pull_to_refresh">To refresh the list of users, pull down</string>
+
+    <!-- User details -->
+    <string name="detailed_gender">Gender: %1$s</string>
+    <plurals name="detailed_yo">
+        <item quantity="other">%1$d y.o</item>
+    </plurals>
+    <string name="detailed_nationality">Nationality: %1$s</string>
+
+    <!-- Address section -->
+    <string name="detailed_address">Address</string>
+    <string name="detailed_street">Street: %1$d, %2$s</string>
+    <string name="detailed_city">City: %1$s</string>
+    <string name="detailed_state">State: %1$s</string>
+    <string name="detailed_country">Country: %1$s</string>
+    <string name="detailed_postcode">Postcode: %1$s</string>
+    <string name="detailed_timezone">Timezone: %1$s, Description: %2$s</string>
+
+    <!-- Contact section -->
+    <string name="detailed_contact">Contact</string>
+    <string name="detailed_email">Email: %1$s</string>
+    <string name="detailed_phone">Phone: %1$s</string>
+
+    <!-- Intents -->
+    <string name="intent_email">Application to process email not found</string>
+    <string name="intent_phone">Application to process phone number not found</string>
+    <string name="intent_address">Application to process address not found</string>
+</resources>

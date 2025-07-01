@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">shift_test</string>
+
+    <!-- Экран всех пользователей -->
+    <string name="all_users_network_error">Ошибка сетевого соединения\nпопробуйте позже</string>
+    <string name="all_users_server_error">Ошибка сервера\nпопробуйте позже</string>
+    <string name="all_users_db_empty">База данных пуста\nчтобы загрузить пользователей, нажмите кнопку ниже</string>
+    <string name="all_users_users_not_found">Пользователи не найдены</string>
+    <string name="all_users_button">Загрузить пользователей</string>
+    <string name="all_users_pull_to_refresh">Чтобы обновить список пользователей, потяните вниз</string>
+
+
+    <!-- Детали пользователя -->
+    <string name="detailed_gender">Пол: %1$s</string>
+    <plurals name="detailed_yo">
+        <item quantity="one">%1$d год</item>
+        <item quantity="few">%1$d года</item>
+        <item quantity="many">%1$d лет</item>
+        <item quantity="other">%1$d лет</item>
+    </plurals>
+    <string name="detailed_nationality">Национальность: %1$s</string>
+
+    <!-- Адрес -->
+    <string name="detailed_address">Адрес</string>
+    <string name="detailed_street">Улица: %2$s, %1$d</string>
+    <string name="detailed_city">Город: %1$s</string>
+    <string name="detailed_state">Штат/Область: %1$s</string>
+    <string name="detailed_country">Страна: %1$s</string>
+    <string name="detailed_postcode">Почтовый индекс: %1$s</string>
+    <string name="detailed_timezone">Часовой пояс: %1$s, Описание: %2$s</string>
+
+    <!-- Контакты -->
+    <string name="detailed_contact">Контакты</string>
+    <string name="detailed_email">Email: %1$s</string>
+    <string name="detailed_phone">Телефон: %1$s</string>
+
+    <!-- Intents -->
+    <string name="intent_email">Приложение для работы с почтой не найдено</string>
+    <string name="intent_phone">Приложение для обработки номера телефона не найдено</string>
+    <string name="intent_address">Приложение для работы с адресом не найдено</string>
+</resources>
